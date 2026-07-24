@@ -1,0 +1,2 @@
+This is my first vi editor program.
+Linux is easy to learn.

@@ -1,0 +1,46 @@
+Linux RajaMohanReddy 6.18.33.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun 18 21:54:43 UTC 2026 x86_64 GNU/Linux
+UID          PID    PPID  C STIME TTY          TIME CMD
+root           1       0  0 07:21 ?        00:00:00 /sbin/init
+root           2       1  0 07:21 hvc0     00:00:00 /init
+root           6       2  0 07:21 hvc0     00:00:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          46       1  0 07:21 ?        00:00:00 /usr/lib/systemd/systemd-journald
+systemd+      78       1  0 07:21 ?        00:00:00 /usr/lib/systemd/systemd-resolved
+root          84       1  0 07:21 ?        00:00:00 /usr/lib/systemd/systemd-udevd
+root         107       1  0 07:21 ?        00:00:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         108       1  0 07:21 ?        00:00:00 /usr/sbin/cron -f -P
+message+     109       1  0 07:21 ?        00:00:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root         140       1  0 07:21 ?        00:00:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root         163       1  0 07:21 ?        00:00:00 /usr/lib/systemd/systemd-logind
+syslog       178       1  0 07:21 ?        00:00:00 /usr/sbin/rsyslogd -n -iNONE
+root         205       1  0 07:21 tty1     00:00:00 /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d - linux
+_chrony      227     107  0 07:21 ?        00:00:00 /usr/sbin/chronyd -n -F 1 -x
+_chrony      235     227  0 07:21 ?        00:00:00 /usr/sbin/chronyd -n -F 1 -x
+root         252       1  0 07:21 ?        00:00:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root         310       2  0 07:21 ?        00:00:00 /init
+root         311     310  0 07:21 ?        00:00:00 /init
+rajam        315     311  0 07:21 pts/0    00:00:00 -bash
+root         316       2  0 07:21 ?        00:00:00 login -- rajam
+rajam        373       1  0 07:21 ?        00:00:00 /usr/lib/systemd/systemd --user
+rajam        375     373  0 07:21 ?        00:00:00 (sd-pam)
+rajam        405     316  0 07:21 pts/1    00:00:00 -bash
+root         907       1  0 07:52 ?        00:00:00 /usr/libexec/wsl-pro-service
+rajam       1061     315  0 08:00 pts/0    00:00:00 ps -ef
+Filesystem      Size  Used Avail Use% Mounted on
+none            7.8G     0  7.8G   0% /usr/lib/modules/6.18.33.2-microsoft-standard-WSL2
+none            7.8G  4.0K  7.8G   1% /mnt/wsl
+drivers         477G  105G  372G  22% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.4G  955G   1% /
+none            7.8G   44K  7.8G   1% /mnt/wslg
+none            7.8G     0  7.8G   0% /usr/lib/wsl/lib
+rootfs          7.8G  2.8M  7.8G   1% /init
+none            7.8G  520K  7.8G   1% /run
+none            7.8G     0  7.8G   0% /run/lock
+none            7.8G     0  7.8G   0% /run/shm
+none            7.8G   80K  7.8G   1% /mnt/wslg/versions.txt
+none            7.8G   80K  7.8G   1% /mnt/wslg/doc
+C:\             477G  105G  372G  22% /mnt/c
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           7.8G     0  7.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           1.6G   12K  1.6G   1% /run/user/1000
